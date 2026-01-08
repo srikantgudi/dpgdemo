@@ -1,0 +1,6 @@
+name "dpgdemo"
+description "D demo app using postgresql"
+authors "Srikant"
+copyright "Copyright © 2026, Srikant"
+license "MIT"
+dependency "dpq" version="~>0.11.6"
