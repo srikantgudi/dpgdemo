@@ -38,7 +38,7 @@ void main(string[] args) {
 	auto sw = StopWatch(AutoStart.yes);
 	bool canLoop = args.length > 1;
     
-	db = Connection("host=localhost port=5432 dbname=northwind user=postgres password=toor");
+	db = Connection("host=localhost port=5432 dbname=northwind user=your_username password=your_password");
 
 	auto totalrows = 0;
 	ulong catCount, prodCount, custCount, ordCount, odCount;
